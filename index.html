@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="fa" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heaven Community | Loading Screen</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Video -->
+    <video autoplay muted loop id="bgVideo">
+        <source src="assets/background.mp4" type="video/mp4">
+    </video>
+    
+    <!-- Blue Overlay -->
+    <div class="blue-overlay"></div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Top Logo Section -->
+        <header class="header">
+            <div class="logo-wrapper">
+                <img src="assets/logo.png" alt="BETA STUDIO" class="logo">
+                <div class="logo-text">
+                    <h1>Heaven Community</h1>
+                    <p class="subtitle">BLUE SERIES LOADINGSCREEN</p>
+                </div>
+            </div>
+            <div class="status">
+                <span class="status-dot"></span>
+                <span id="statusText">CONNECTING...</span>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Left: Server Info & Gallery -->
+            <div class="left-panel">
+                <!-- Server Info -->
+                <div class="info-card">
+                    <h2><i class="fas fa-server"></i> SERVER INFO</h2>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <span class="info-label">VERSION</span>
+                            <span class="info-value">v3.0</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">PLAYERS</span>
+                            <span class="info-value">127/256</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">PING</span>
+                            <span class="info-value">32ms</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">STATUS</span>
+                            <span class="info-value online">ONLINE</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery -->
+                <div class="gallery-card">
+                    <h2><i class="fas fa-images"></i> SERVER GALLERY</h2>
+                    <div class="gallery-grid">
+                        <div class="gallery-item" style="background-image: url('assets/1.jpg');">
+                            <div class="gallery-overlay">CITY LIFE</div>
+                        </div>
+                        <div class="gallery-item" style="background-image: url('assets/2.jpg');">
+                            <div class="gallery-overlay">ROLEPLAY</div>
+                        </div>
+                        <div class="gallery-item" style="background-image: url('assets/3.jpg');">
+                            <div class="gallery-overlay">COMMUNITY</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Center: Loading Bar -->
+            <div class="center-panel">
+                <div class="welcome-box">
+                    <h2>WELCOME TO <span class="highlight">ServerName</span></h2>
+                    <p class="welcome-text">
+                        Experience the ultimate roleplay adventure in Los Santos. Join our community and start your journey today.
+                    </p>
+                </div>
+
+                <!-- Loading Progress -->
+                <div class="loading-box">
+                    <div class="loading-header">
+                        <span>LOADING ASSETS</span>
+                        <span id="percent">0%</span>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar" id="progressBar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                    </div>
+                    <div class="loading-steps">
+                        <div class="step" data-step="1">CLIENT</div>
+                        <div class="step" data-step="2">SCRIPTS</div>
+                        <div class="step" data-step="3">MAP</div>
+                        <div class="step" data-step="4">SPAWN</div>
+                    </div>
+                </div>
+
+                <!-- Social Media -->
+                <div class="social-box">
+                    <h3>CONNECT WITH US</h3>
+                    <div class="social-icons">
+                        <a href="#" class="social-link discord">
+                            <i class="fab fa-discord"></i>
+                            <span>Discord</span>
+                        </a>
+                        <a href="#" class="social-link youtube">
+                            <i class="fab fa-youtube"></i>
+                            <span>YouTube</span>
+                        </a>
+                        <a href="#" class="social-link instagram">
+                            <i class="fab fa-instagram"></i>
+                            <span>Instagram</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Staff & Music -->
+            <div class="right-panel">
+                <!-- Staff Team -->
+                <div class="staff-card">
+                    <h2><i class="fas fa-users"></i> STAFF TEAM</h2>
+                    <div class="staff-list">
+                        <div class="staff-member">
+                            <div class="staff-avatar">
+                                <img src="assets/staff1.png" alt="Owner">
+                            </div>
+                            <div class="staff-info">
+                                <h4>AmirBrando</h4>
+                                <p class="staff-role">FOUNDER</p>
+                            </div>
+                        </div>
+                        <div class="staff-member">
+                            <div class="staff-avatar">
+                                <img src="assets/staff2.png" alt="Admin">
+                            </div>
+                            <div class="staff-info">
+                                <h4>AdminName</h4>
+                                <p class="staff-role">ADMIN</p>
+                            </div>
+                        </div>
+                        <div class="staff-member">
+                            <div class="staff-avatar">
+                                <img src="assets/staff3.png" alt="Developer">
+                            </div>
+                            <div class="staff-info">
+                                <h4>AmirBrando</h4>
+                                <p class="staff-role">DEVELOPER</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Music Player -->
+                <div class="music-card">
+                    <h2><i class="fas fa-music"></i> NOW PLAYING</h2>
+                    <div class="music-player">
+                        <div class="music-cover">
+                            <img src="assets/music-cover.png" alt="Cover" id="musicCover">
+                            <div class="vinyl-effect"></div>
+                        </div>
+                        <div class="music-info">
+                            <h3 id="trackTitle">Midnight City</h3>
+                            <p id="trackArtist">M83</p>
+                        </div>
+                        <div class="music-controls">
+                            <button class="control-btn" id="prevBtn">
+                                <i class="fas fa-step-backward"></i>
+                            </button>
+                            <button class="play-btn" id="playBtn">
+                                <i class="fas fa-play" id="playIcon"></i>
+                            </button>
+                            <button class="control-btn" id="nextBtn">
+                                <i class="fas fa-step-forward"></i>
+                            </button>
+                        </div>
+                        <div class="volume-control">
+                            <i class="fas fa-volume-up"></i>
+                            <input type="range" id="volumeSlider" min="0" max="100" value="50">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Heaven Community © 2024 | ALL RIGHTS RESERVED</p>
+            <p class="footer-links">
+                <a href="#">Terms of Service</a> • 
+                <a href="#">Privacy Policy</a> • 
+                <a href="#">Support</a>
+            </p>
+        </footer>
+    </div>
+
+    <!-- Audio Element -->
+    <audio id="backgroundMusic" loop>
+        <source src="assets/music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
